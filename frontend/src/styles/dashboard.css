@@ -1,0 +1,80 @@
+.dashboard {
+    padding: 30px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard h1 {
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin: 0;
+    color: #555;
+}
+
+.card p {
+    font-size: 28px;
+    margin-top: 10px;
+    color: #667eea;
+}
+
+/* ===== DASHBOARD CENTERING FIX ===== */
+
+.dashboard-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertical center */
+    align-items: center;
+    /* horizontal center */
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* heading spacing */
+.dashboard-wrapper h1 {
+    margin-bottom: 6px;
+}
+
+.dashboard-wrapper .subtitle {
+    margin-bottom: 30px;
+    opacity: 0.85;
+}
+
+/* cards container */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 600px;
+    width: 100%;
+}
+
+/* cards */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* mobile responsive */
+@media (max-width: 600px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
